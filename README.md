@@ -32,6 +32,27 @@ half-turn metric).
   cube) — the program never reads the wall clock, so two runs on the same
   set write byte-identical outputs.
 
+## Practice-set results (kit's published set, scored with the kit's scorer)
+
+| instance | par | solution | points |
+|----------|-----|----------|--------|
+| i001 | 16 | 21 | 664.4 |
+| i002 | 14 | 20 | 592.0 |
+| i003 | 15 | 20 | 650.0 |
+| i004 | 14 | 21 | 555.6 |
+| i005 | 16 | 19 | 767.3 |
+| i006 | 14 | 20 | 592.0 |
+| i007 | 16 | 21 | 664.4 |
+| i008 | 15 | 18 | 755.6 |
+| i009 | 15 | 20 | 650.0 |
+| i010 | 15 | 21 | 608.2 |
+
+**Score 649,939** (house baseline two-phase 1.0.0 scores 585,405 on the
+same set). Whole-set wall time ≈ 13 s locally, inside a third of the 60 s
+budget. Two executions reproduce byte for byte. On three freshly drawn
+sets the solver scored 676,559 / 701,552 / 706,984 against the baseline's
+587,430 / 561,341 / 616,014 — beating it on every set.
+
 ## Run it locally
 
 ```sh
